@@ -1,0 +1,12 @@
+# Database Settings
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=your_password
+DB_NAME=countries_db
+DB_PORT=3306
+
+# Server Settings
+PORT=3000
+
+# Image Settings
+SUMMARY_IMAGE_PATH=cache/summary.png
